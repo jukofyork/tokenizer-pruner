@@ -1,3 +1,7 @@
+NOTE: 110% slop, but uploaded as might be useful...
+
+---
+
 # Qwen-Tokenizer-Pruner
 
 Tools for **pruning the vocabulary of large HuggingFace models that use a BPE
